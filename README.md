@@ -23,13 +23,19 @@ https://github.com/user-attachments/assets/115e1ec2-6a04-42db-9324-098ba7fc4c7d
 ---
 <img src="about-me.svg" alt="About Me">
 
-I'm a native Indonesian (ID-ID) speaker and AI Trainer with hands-on experience in AI data annotation, video annotation, robotics motion capture, and AI response evaluation.
 
-With a background in warehouse operations and inventory management, I bring strong attention to detail, analytical thinking, and quality control skills to AI data projects.
+I'm a native Indonesian (ID-ID) speaker, AI Data Annotator, and AI Trainer with a diverse professional background in warehouse operations, inventory management, and AI data projects.
 
-I also have experience working with structured annotation guidelines, evaluating AI-generated outputs, and performing data labeling tasks across different project types.
+I have professional experience in warehouse supervision, including dry and cold storage operations, raw material management, inventory control, stock opname, Excel reporting, and leading a team of more than 20 employees. I have also worked as a Subject Matter Expert (SME), contributing industry knowledge and practical operational experience to AI knowledge and data creation tasks.
+
+My AI-related experience includes email data collection, script-based voice recording, audio data collection, robotics motion capture evaluation, floor plan annotation, LiDAR point cloud labeling, and first-person (egocentric) video annotation. I also have experience in egocentric video quality review and AI-generated response evaluation.
+
+These experiences have strengthened my analytical thinking, attention to detail, quality control, and ability to work with structured guidelines across different data types, including text, audio, images, 3D spatial data, and video.
+
+I am comfortable working remotely, adapting to new platforms, and contributing to AI training, data annotation, language data collection, SME knowledge tasks, and AI model evaluation.
 
 **Open to remote and freelance AI training roles.**
+
 ---
 
 
