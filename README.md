@@ -70,21 +70,28 @@ I also have experience working with structured annotation guidelines, evaluating
 | [Supply Chain & Procurement SME](https://github.com/Atmansyah/ai-data-annotation-portfolio/tree/main/supply-chain-sme) | Task design, reference answers, evaluation criteria |
 
 
-## 💼 Experience & Skills
+
+## 🛠️ Experience & Skills
 
 - **AI Annotation:** Image, video, 3D bounding box, and LiDAR annotation
 - **AI Evaluation:** AI response evaluation and data quality assessment
+- **Quality Review:** Reviewing egocentric video annotations and flagging camera, content, and task violations
+- **Subject Matter Expertise:** Supply chain and procurement task design, reference answers, and evaluation criteria
 - **Robotics:** Motion capture and human movement annotation
 - **Language Tasks:** Indonesian transcription and language evaluation
 - **Data Management:** Data processing, reporting, and Microsoft Excel (Intermediate)
 
 ## 💼 Project Experience
 
+- **Subject Matter Expert (Supply Chain & Procurement):** Designing realistic warehouse and procurement tasks, synthetic business documents, reference answers, and evaluation criteria for AI training.
+- **AI Data Quality Reviewer (Egocentric Video):** Reviewing first-person video annotations for camera, content, and task violations.
 - **AI Data Annotation & Evaluation:** Image annotation, image description, prompt response, and AI response/image evaluation based on project guidelines.
 - **Robotics Motion Capture:** Human movement annotation and action description.
 - **Parking Lot & Floor Plan Annotation:** Vehicle detection, spatial labeling, and floor plan annotation.
 - **First-Person Video Annotation:** Human activity, object interaction, and movement annotation.
 - **Email Data Collection:** Email data collection, organization, and EML file conversion.
+
+
 
 ## 🌍 Languages
 
