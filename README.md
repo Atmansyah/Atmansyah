@@ -28,6 +28,7 @@ I'm a native Indonesian (ID-ID) speaker and AI Trainer with hands-on experience 
 With a background in warehouse operations and inventory management, I bring strong attention to detail, analytical thinking, and quality control skills to AI data projects.
 
 I also have experience working with structured annotation guidelines, evaluating AI-generated outputs, and performing data labeling tasks across different project types.
+
 **Open to remote and freelance AI training roles.**
 ---
 
