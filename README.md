@@ -28,7 +28,7 @@ I'm a native Indonesian (ID-ID) speaker and AI Trainer with hands-on experience 
 With a background in warehouse operations and inventory management, I bring strong attention to detail, analytical thinking, and quality control skills to AI data projects.
 
 I also have experience working with structured annotation guidelines, evaluating AI-generated outputs, and performing data labeling tasks across different project types.
-
+**Open to remote and freelance AI training roles.**
 ---
 
 
@@ -43,11 +43,13 @@ I also have experience working with structured annotation guidelines, evaluating
 </a>
   <a href="https://github.com/Atmansyah/ai-data-annotation-portfolio/tree/main/language-evaluation">
   <img src="https://img.shields.io/badge/Language_Evaluation-1677C8?style=for-the-badge"/>
+     </a>
 <a href="https://github.com/Atmansyah/ai-data-annotation-portfolio/tree/main/data-quality">
   <img src="https://img.shields.io/badge/Data_Quality-0088F0?style=for-the-badge"/>
 </a>
   <a href="https://github.com/Atmansyah/ai-data-annotation-portfolio/tree/main/plan-floor-annotation"><img src="https://img.shields.io/badge/Floor_Plan_Annotation-0088F0?style=for-the-badge"/></a>
   <a href="https://github.com/Atmansyah/ai-data-annotation-portfolio/tree/main/lidar-point-cloud-parking-lot-annotation"><img src="https://img.shields.io/badge/LiDAR_Point_Cloud_Annotation-0088F0?style=for-the-badge"/></a>
+    <a href="https://github.com/Atmansyah/ai-data-annotation-portfolio/tree/main/supply-chain-sme"><img src="https://img.shields.io/badge/Supply_Chain_SME-0088F0?style=for-the-badge"/></a>
 </p>
 
 
@@ -55,20 +57,17 @@ I also have experience working with structured annotation guidelines, evaluating
 
 ## 📂 Portfolio Projects
 
-**1. LiDAR Point Cloud Annotation – Parking Lot**  
-3D object identification, vehicle detection, and point cloud annotation.
+🌐 **[View my full portfolio website](https://atmansyah.github.io/ai-data-annotation-portfolio/)**
 
-**2. 3D Bounding Box Annotation**  
-3D object localization, bounding box placement, and spatial labeling.
-
-**3. First-Person Video Annotation**  
-Human activity recognition, object interaction, and movement annotation.
-
-**4. Robotics Motion Capture**  
-Human motion tracking, movement annotation, and activity description.
-
-**5. Floor Plan Annotation**  
-Room identification, object labeling, and spatial layout annotation.
+| Project | Focus |
+|---|---|
+| [LiDAR Point Cloud Annotation – Parking Lot](https://github.com/Atmansyah/ai-data-annotation-portfolio/tree/main/lidar-point-cloud-parking-lot-annotation) | 3D object identification, vehicle detection, point cloud annotation |
+| [3D Bounding Box Annotation](https://github.com/Atmansyah/ai-data-annotation-portfolio/tree/main/3d-bounding-box-annotation) | 3D object localization, bounding box placement, spatial labeling |
+| [First-Person Video Annotation](https://github.com/Atmansyah/ai-data-annotation-portfolio/tree/main/video-annotation) | Human activity recognition, object interaction, movement annotation |
+| [First-Person Video Review (QA)](https://github.com/Atmansyah/ai-data-annotation-portfolio/tree/main/video-review-quality-assurance) | Quality review of egocentric videos, flagging violations |
+| [Robotics Motion Capture](https://github.com/Atmansyah/ai-data-annotation-portfolio/tree/main/robotics-motion-capture) | Human motion tracking, movement annotation, activity description |
+| [Floor Plan Annotation](https://github.com/Atmansyah/ai-data-annotation-portfolio/tree/main/plan-floor-annotation) | Room identification, object labeling, spatial layout |
+| [Supply Chain & Procurement SME](https://github.com/Atmansyah/ai-data-annotation-portfolio/tree/main/supply-chain-sme) | Task design, reference answers, evaluation criteria |
 
 
 ## 💼 Experience & Skills
@@ -90,7 +89,7 @@ Room identification, object labeling, and spatial layout annotation.
 ## 🌍 Languages
 
 - Indonesian: Native
-- English: Professional reading and writing
+- English: Professional working proficiency (EF SET C1 Advanced; Reading and Listening C2)
 
 ---
 
