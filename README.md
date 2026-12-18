@@ -21,7 +21,7 @@ https://github.com/user-attachments/assets/115e1ec2-6a04-42db-9324-098ba7fc4c7d
 </p>
 
 ---
-## 👋 About Me
+<img src="about-me.svg" alt="About Me">
 
 I'm a native Indonesian (ID-ID) speaker and AI Trainer with hands-on experience in AI data annotation, video annotation, robotics motion capture, and AI response evaluation.
 
