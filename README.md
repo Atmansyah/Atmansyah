@@ -72,7 +72,6 @@ I also have experience working with structured annotation guidelines, evaluating
 
 
 ## 🛠️ Experience & Skills
-
 - **AI Annotation:** Image, video, 3D bounding box, and LiDAR annotation
 - **AI Evaluation:** AI response evaluation and data quality assessment
 - **Quality Review:** Reviewing egocentric video annotations and flagging camera, content, and task violations
@@ -80,9 +79,7 @@ I also have experience working with structured annotation guidelines, evaluating
 - **Robotics:** Motion capture and human movement annotation
 - **Language Tasks:** Indonesian transcription and language evaluation
 - **Data Management:** Data processing, reporting, and Microsoft Excel (Intermediate)
-
 ## 💼 Project Experience
-
 - **Subject Matter Expert (Supply Chain & Procurement):** Designing realistic warehouse and procurement tasks, synthetic business documents, reference answers, and evaluation criteria for AI training.
 - **AI Data Quality Reviewer (Egocentric Video):** Reviewing first-person video annotations for camera, content, and task violations.
 - **AI Data Annotation & Evaluation:** Image annotation, image description, prompt response, and AI response/image evaluation based on project guidelines.
@@ -91,10 +88,43 @@ I also have experience working with structured annotation guidelines, evaluating
 - **First-Person Video Annotation:** Human activity, object interaction, and movement annotation.
 - **Email Data Collection:** Email data collection, organization, and EML file conversion.
 
+  ## 🏭 Work History
+
+**Warehouse Supervisor | PT Makanan Sehat Nusantara** 
+
+*Food processing (seafood and processed meat)*
+- Supervised daily warehouse operations across two facilities: Dry Warehouse and Cold Storage Warehouse, ensuring efficient storage, handling, and distribution of products.
+- Managed the end-to-end warehouse processes, including receiving, inspection, put-away, storage, picking, and issuing of goods.
+- Monitored inventory levels and maintained accurate stock records for both temperature-sensitive products and dry goods.
+- Ensured proper storage conditions and compliance with temperature requirements to maintain product quality and prevent spoilage.
+- Coordinated incoming and outgoing shipments, ensuring that all goods were properly documented and recorded.
+- Conducted regular stock monitoring and physical inventory checks to identify discrepancies and maintain inventory accuracy.
+- Implemented proper warehouse organization and storage practices to maximize space utilization and improve operational efficiency.
+- Coordinated with purchasing, production, and other related departments to ensure material availability and smooth warehouse operations.
+- Monitored stock movement, product handling, and warehouse activities to minimize losses, damage, and inventory discrepancies.
+- Ensured warehouse cleanliness, safety, and compliance with operational procedures.
+
+**Warehouse Supervisor | PT Sundaya Indonesia** 
+
+*Solar power plant (PLTS) and solar energy systems*
+- Led daily warehouse operations across two areas, including raw material inventory and general warehouse activities.
+- Supervised a team of 20+ warehouse staff: assigned responsibilities, monitored productivity and attendance, and kept operational discipline and targets on track.
+- Oversaw receiving, inspection, storage, picking, issuing, and distribution of raw materials and other warehouse items, with complete documentation for goods received, goods issued, and stock transfers.
+- Kept physical stock consistent with system records through continuous monitoring of stock movements.
+- Prepared periodic inventory reports in Microsoft Excel to support stock monitoring and management decisions.
+- Organized and conducted regular stock opname, investigated variances, and coordinated corrective actions to prevent recurring discrepancies.
+- Tracked minimum and maximum stock levels to secure material availability and avoid shortages or excess inventory.
+- Coordinated with procurement, production, and other departments to deliver materials on time for operational needs.
+- Improved warehouse layout, storage arrangements, and inventory organization to optimize space and workflow efficiency.
+- Supported continuous improvement initiatives for warehouse efficiency, inventory control, and team performance.
+  
+## 🎓 Education
+
+**B.Sc. in Accounting** | Gunadarma University
+
 
 
 ## 🌍 Languages
-
 - Indonesian: Native
 - English: Professional working proficiency (EF SET C1 Advanced; Reading and Listening C2)
 
